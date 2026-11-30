@@ -305,6 +305,12 @@ jobs:
           sysext: 'cilium-cli'
           image: ${{ env.IMAGE }}
 
+      - name: "Build sysext: cloud-hypervisor"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'cloud-hypervisor'
+          image: ${{ env.IMAGE }}
+
       - name: "Build sysext: dnclient"
         uses: ./.github/actions/build
         with:
@@ -510,6 +516,12 @@ jobs:
         uses: ./.github/actions/build
         with:
           sysext: 'cilium-cli'
+          image: ${{ env.IMAGE }}
+
+      - name: "Build sysext: cloud-hypervisor"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'cloud-hypervisor'
           image: ${{ env.IMAGE }}
 
       - name: "Build sysext: dnclient"
@@ -818,6 +830,12 @@ jobs:
           sysext: 'cilium-cli'
           image: ${{ env.IMAGE }}
 
+      - name: "Build sysext: cloud-hypervisor"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'cloud-hypervisor'
+          image: ${{ env.IMAGE }}
+
       - name: "Build sysext: dnclient"
         uses: ./.github/actions/build
         with:
@@ -957,6 +975,12 @@ jobs:
         uses: ./.github/actions/build
         with:
           sysext: 'cilium-cli'
+          image: ${{ env.IMAGE }}
+
+      - name: "Build sysext: cloud-hypervisor"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'cloud-hypervisor'
           image: ${{ env.IMAGE }}
 
       - name: "Build sysext: dnclient"
