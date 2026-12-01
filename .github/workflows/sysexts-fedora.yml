@@ -530,6 +530,12 @@ jobs:
           sysext: 'dnclient'
           image: ${{ env.IMAGE }}
 
+      - name: "Build sysext: docker-ce"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'docker-ce'
+          image: ${{ env.IMAGE }}
+
       - name: "Build sysext: ghostty"
         uses: ./.github/actions/build
         with:
@@ -600,6 +606,12 @@ jobs:
         uses: ./.github/actions/build
         with:
           sysext: 'nordvpn'
+          image: ${{ env.IMAGE }}
+
+      - name: "Build sysext: openh264"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'openh264'
           image: ${{ env.IMAGE }}
 
       - name: "Build sysext: tailscale"
@@ -989,6 +1001,12 @@ jobs:
           sysext: 'dnclient'
           image: ${{ env.IMAGE }}
 
+      - name: "Build sysext: docker-ce"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'docker-ce'
+          image: ${{ env.IMAGE }}
+
       - name: "Build sysext: ghostty"
         uses: ./.github/actions/build
         with:
@@ -1029,6 +1047,12 @@ jobs:
         uses: ./.github/actions/build
         with:
           sysext: 'netbird'
+          image: ${{ env.IMAGE }}
+
+      - name: "Build sysext: openh264"
+        uses: ./.github/actions/build
+        with:
+          sysext: 'openh264'
           image: ${{ env.IMAGE }}
 
       - name: "Build sysext: tailscale"
