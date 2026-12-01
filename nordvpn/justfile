@@ -9,7 +9,6 @@ pre_commands := "rpm --import https://repo.nordvpn.com/yum/nordvpn/centos/x86_64
 # We don't want the GUI for this sysext
 dnf_weak_deps := "false"
 base_images := "
-quay.io/fedora-ostree-desktops/base-atomic:43 x86_64
 quay.io/fedora-ostree-desktops/base-atomic:44 x86_64
 quay.io/fedora-ostree-desktops/base-atomic:45 x86_64
 "
